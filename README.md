@@ -19,6 +19,8 @@ Each example reads a list of prompts from `prompts.json`, submits them through t
 
 Swap the person or the product in a video you filmed, or restyle it with a prompt: [How to Swap a Person or Product in Your Own Video with AI](https://useapi.net/docs/articles/swap-person-or-product-in-video-api) runs the same clip through Google Flow, HappyWan, Kling and PixVerse, with the price of an 8-second edit and curl for each.
 
+The article in other languages: [中文](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-zh) · [日本語](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-ja) · [Português](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-pt) · [Español](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-es) · [Tiếng Việt](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-vi) · [Bahasa Indonesia](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-id) · [ไทย](https://useapi.net/docs/articles/swap-person-or-product-in-video-api-th).
+
 ## Quick start
 
 You need [Node.js](https://nodejs.org) v21 or newer (no dependencies to install), a useapi.net [API token](https://useapi.net/docs/start-here/setup-useapi?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api), and a connected [Kling account](https://useapi.net/docs/start-here/setup-kling?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) (one [$15/month subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) covers every useapi.net API and 3 Kling accounts):
