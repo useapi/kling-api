@@ -46,6 +46,7 @@ Changelog:
 - November 5, 2026: omni_version is checked (o1, v3, v4, v4-flash). v4 and v4-flash take prompts up to
   8000 characters; v4 runs 3-30s and v4-flash 3-20s at std (720p) only. Multi-shot is v3 only.
 - November 19, 2026: v4 also runs in 4K (mode 4k), and hdr: true makes HDR video on v4 with mode pro or 4k.
+- December 12, 2026: video_1 and video_mode. With video_mode transform, o1, v3 and v4 edit video_1 (v4: 3-30s).
 
 */
 
@@ -109,6 +110,10 @@ function buildBody(email, prompt) {
         aspect_ratio,
         count
     };
+
+    // The video to borrow from (video_mode reference, the default) or to edit (video_mode transform).
+    if (prompt.video_1) body.video_1 = prompt.video_1;
+    if (prompt.video_mode) body.video_mode = prompt.video_mode;
 
     // Pass through any image_1..image_7 and element_1..element_7 references.
     for (let i = 1; i <= 7; i++) {
@@ -373,7 +378,7 @@ async function execute(apiToken, email, promptFile) {
 
     // Parameters accepted by this script for the Omni endpoint.
     // See https://useapi.net/docs/api-kling-v1/post-kling-videos-omni for the full parameter set.
-    const baseParams = ['prompt', 'omni_version', 'mode', 'hdr', 'aspect_ratio', 'duration', 'count', 'shots'];
+    const baseParams = ['prompt', 'omni_version', 'mode', 'hdr', 'aspect_ratio', 'duration', 'count', 'shots', 'video_1', 'video_mode'];
     const refParams = (n) => [`image_${n}`, `element_${n}`];
     const supportedParams = [...baseParams, ...[1, 2, 3, 4, 5, 6, 7].flatMap(refParams)];
 
@@ -424,6 +429,12 @@ async function execute(apiToken, email, promptFile) {
             else if (prompt.hdr && !['pro', '4k'].includes(mode ?? 'std'))
                 warnings.push(`hdr needs mode pro or 4k (no HDR at 720p). Prompt ${i}`);
         }
+
+        // An edit needs the video it edits, and Kling 4.0 Flash does not edit
+        if (prompt.video_mode === 'transform' && !prompt.video_1)
+            warnings.push(`video_mode transform needs video_1, the video to edit. Prompt ${i}`);
+        if (prompt.video_mode === 'transform' && version === 'v4-flash')
+            warnings.push(`video_mode transform is not for v4-flash. Prompt ${i}`);
 
         if (hasShots) {
             if (shots.length < 2 || shots.length > 6)

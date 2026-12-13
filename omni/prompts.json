@@ -27,5 +27,12 @@
             { "prompt": "Cinematic medium shot, a chef standing behind a stainless steel stove @image_1, focused intently on the pan.", "duration": "3" },
             { "prompt": "Continuous scene at the same stove @image_1. The chef flips the food high into the air, then turns sharply to the camera.", "duration": "3" }
         ]
+    },
+    {
+        "omni_version": "v4",
+        "video_mode": "transform",
+        "mode": "std",
+        "video_1": "https://s21-kling.klingai.com/.../clip.mp4",
+        "prompt": "Change the season in @video_1 to winter: snow on the trees and the ground, soft light. Keep the person, the camera and the movement."
     }
 ]

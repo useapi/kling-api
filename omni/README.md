@@ -28,9 +28,10 @@ node ./kling-omni.mjs <API_TOKEN> <EMAIL> [PROMPTS_FILE]
 
 - Multi-image reference: upload each image first via [POST /assets](https://useapi.net/docs/api-kling-v1/post-kling-assets?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) and pass the returned URLs as `image_1`…`image_7`, then cite them in the prompt with `@image_1`, `@image_2`, etc.
 - Video Elements: create a reusable character/object once via [POST /elements](https://useapi.net/docs/api-kling-v1/post-kling-elements?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api), then pass its `id` as `element_1`…`element_7` and reference it with `@element_1`. Images and elements share the same pool of 7 slots.
+- Edit a video (`o1`, `v3` and `v4`): upload the clip via [POST /assets](https://useapi.net/docs/api-kling-v1/post-kling-assets?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api), pass its URL as `video_1` with `video_mode: transform`, and describe the change in the prompt. Say first what to change, then what to keep. On `v4` the clip can be 3 to 30 seconds and costs 12 Kling credits a second at 720p, 18 at 1080p and 42 at 4K. [Examples](https://useapi.net/blog/261212?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api)
 - Multi-shot (`v3` only, not `o1`, `v4` or `v4-flash`): replace `prompt`/`duration` with a `shots` array of `{ "prompt", "duration" }` objects (2–6 shots, total duration 3–15s).
 
-The placeholder `https://s21-kling.klingai.com/.../...jpg` URLs and the `u_123…` element id in `prompts.json` are examples — replace them with your own uploaded asset URLs and saved element IDs. Every parameter is documented on [POST /videos/omni](https://useapi.net/docs/api-kling-v1/post-kling-videos-omni?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api).
+The placeholder `https://s21-kling.klingai.com/.../` URLs and the `u_123…` element id in `prompts.json` are examples — replace them with your own uploaded asset URLs and saved element IDs. Every parameter is documented on [POST /videos/omni](https://useapi.net/docs/api-kling-v1/post-kling-videos-omni?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api).
 
 ---
 

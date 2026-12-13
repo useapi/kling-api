@@ -26,13 +26,12 @@ node ./kling-kolors.mjs <API_TOKEN> <EMAIL> [PROMPTS_FILE]
 
 ### Related (curl)
 
-Three image features build on the same account, covered in the [tutorial](https://useapi.net/docs/articles/kling-features-bash?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api#image-generation-kolors):
+Two image features build on the same account, covered in the [tutorial](https://useapi.net/docs/articles/kling-features-bash?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api#image-generation-kolors):
 
-- Virtual try-on — [POST /images/virtual-try-on](https://useapi.net/docs/api-kling-v1/post-kling-images-virtual-try-on?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) dresses a `humanImage` in a garment (`dressInput`, or `upperInput` / `lowerInput`).
 - Multi-element composition — [POST /images/kolors-elements](https://useapi.net/docs/api-kling-v1/post-kling-images-kolors-elements?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) composes up to four subject images (plus optional scene/style references) into one scene.
 - Upscale — [POST /images/upscale](https://useapi.net/docs/api-kling-v1/post-kling-images-upscale?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) takes a `task_id` + `workId` from a completed KOLORS task and returns a higher-resolution version.
 
-All three are asynchronous and resolve through the same task poll.
+Both are asynchronous and resolve through the same task poll.
 
 ---
 

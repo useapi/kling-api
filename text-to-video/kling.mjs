@@ -1,9 +1,9 @@
 /*
 
-Script version 1.3, November 19, 2026
+Script version 1.4, December 12, 2026
 
 Script to batch-generate videos using prompts with the Kling API v1 by useapi.net 🚀
-Defaults to the kling-v1-6 model and uses the asynchronous text2video endpoint.
+Defaults to the kling-v2-6 model and uses the asynchronous text2video endpoint.
 For more details visit https://useapi.net/docs/api-kling-v1/post-kling-videos-text2video
 
 Installation Instructions:
@@ -40,6 +40,7 @@ Changelog:
 - October 18, 2026: Kling 4.0 (kling-v4-0) prompts, 3-30s, up to 8000-character prompts.
 - November 5, 2026: Kling 4.0 Flash (kling-v4-0-flash) prompts, 3-20s, 720p (std) only, up to 8000-character prompts.
 - November 19, 2026: Kling 4.0 in 4K (mode 4k) and the hdr param (true: HDR video, kling-v4-0 with mode pro or 4k).
+- December 12, 2026: The default model is kling-v2-6. Kling took kling-v1-6 out of service.
 
 */
 
@@ -53,7 +54,7 @@ import { Readable } from 'node:stream';
 const RESULTS_FILE = 'kling_results.txt';
 const ERRORS_FILE = 'kling_errors.txt';
 const DEFAULT_PROMPTS_FILE = 'prompts.json';
-const DEFAULT_MODEL = 'kling-v1-6';
+const DEFAULT_MODEL = 'kling-v2-6';
 const SLEEP_429 = 10 * 1000; // in milliseconds
 const MAX_429_RETRIES = 6;   // give up a prompt after this many consecutive 429s (all accounts busy)
 const SLEEP_POLL = 20 * 1000; // in milliseconds
