@@ -1,6 +1,6 @@
 /*
 
-Script version 1.4, December 12, 2026
+Script version 1.5, December 23, 2026
 
 Script to batch-generate videos using prompts with the Kling API v1 by useapi.net 🚀
 Defaults to the kling-v2-6 model and uses the asynchronous text2video endpoint.
@@ -41,6 +41,7 @@ Changelog:
 - November 5, 2026: Kling 4.0 Flash (kling-v4-0-flash) prompts, 3-20s, 720p (std) only, up to 8000-character prompts.
 - November 19, 2026: Kling 4.0 in 4K (mode 4k) and the hdr param (true: HDR video, kling-v4-0 with mode pro or 4k).
 - December 12, 2026: The default model is kling-v2-6. Kling took kling-v1-6 out of service.
+- December 23, 2026: Removed negative_prompt and cfg_scale: no current text-to-video model takes them.
 
 */
 
@@ -86,7 +87,7 @@ async function fetchAccounts(apiToken) {
 
 // Submit a single text-to-video prompt. Returns { status, taskId }.
 async function submitVideo(apiToken, email, prompt, index) {
-    const { model_name, prompt: text, aspect_ratio, mode, hdr, duration, negative_prompt, cfg_scale } = prompt;
+    const { model_name, prompt: text, aspect_ratio, mode, hdr, duration } = prompt;
 
     const useModel = model_name ?? DEFAULT_MODEL;
 
@@ -99,9 +100,7 @@ async function submitVideo(apiToken, email, prompt, index) {
         aspect_ratio,
         mode,
         hdr,
-        duration,
-        negative_prompt,
-        cfg_scale
+        duration
     });
 
     const createResponse = await fetch(urlText2Video, {
@@ -272,7 +271,7 @@ async function main() {
         process.exit(1);
     }
 
-    console.info('Script v1.2');
+    console.info('Script v1.5');
 
     console.info('Node version is: ' + process.version);
 
@@ -338,7 +337,7 @@ async function execute(apiToken, email, promptFile) {
 
     // Parameters accepted by this script for the text2video endpoint.
     // See https://useapi.net/docs/api-kling-v1/post-kling-videos-text2video for the full parameter set.
-    const supportedParams = ['model_name', 'prompt', 'aspect_ratio', 'mode', 'hdr', 'duration', 'negative_prompt', 'cfg_scale'];
+    const supportedParams = ['model_name', 'prompt', 'aspect_ratio', 'mode', 'hdr', 'duration'];
 
     const invalidKeys = (prompt) => Object.keys(prompt).filter(key => !key.startsWith('__') && !supportedParams.includes(key))
 
