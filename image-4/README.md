@@ -12,7 +12,7 @@ See it run: [the results in a 40-second YouTube Short](https://youtube.com/short
 
 - [Node.js](https://nodejs.org) v21 or newer (no dependencies to install, uses built-in `fetch`)
 - A useapi.net [API token](https://useapi.net/docs/start-here/setup-useapi?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) (one [$15/month subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) covers every useapi.net API)
-- A connected [Kling account](https://useapi.net/docs/start-here/setup-kling?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) email, on a Kling AI subscription of Standard or higher. 4K and 8K need a paid plan too
+- A connected [Kling account](https://useapi.net/docs/start-here/setup-kling?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api) email, on a Kling AI subscription of Standard or higher, for 2K, 4K and 8K
 
 ## Usage
 
@@ -41,7 +41,7 @@ Kling writes a `web_design` page's text in Chinese unless the prompt names the l
 
 ## What it costs
 
-Kling Image 4.0 uses your Kling AI subscription's credits: 4 an image at 2K, 6 at 4K and 10 at 8K, the same in Series Mode. A product detail page is 15 to 55 credits and a web design 35 at 1K or 38 at 2K. On Kling's Pro subscription ($32.56 a month for 3,000 credits) a 2K image costs $0.04 and an 8K one $0.11, against $0.06 and $0.15 on Kling's developer API, which sells Kling Image 4.0 in image packs from $300 and charges for each reference image as well (as of November 19, 2026). The prompts in `prompts.json` made 13 images and pages for 102 credits in our run, with 8K at Kling's sale price of 6.
+Kling Image 4.0 uses your Kling AI subscription's credits: 4 an image at 2K, 6 at 4K and 10 at 8K, the same in Series Mode. A product detail page is 15 to 55 credits and a web design 35 at 1K or 38 at 2K. On Kling's Pro subscription ($32.56 a month for 3,000 credits) a 2K image costs $0.04 and an 8K one $0.11, against $0.06 and $0.15 on Kling's developer API, which sells Kling Image 4.0 in image packs from $300 and charges for each reference image as well (as of December 2026). Until December 31, 2026, Kling charges paid plans less: 2 credits at 2K and 4K, and 5 at 8K. The prompts in `prompts.json` made 13 images and pages for 102 credits in our run, with 8K at Kling's sale price of 6.
 
 ---
 
