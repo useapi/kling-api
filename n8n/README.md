@@ -42,7 +42,7 @@ The video links in the sheet are Kling's own CDN links, and the workflow downloa
 
 ### Requirements
 
-You need a useapi.net subscription and one or more Kling accounts. Videos need a paid Kling AI subscription (Standard or higher), since the free plan has no video credits, and Kling 4.0 must be open to the account (a `403` says when it isn't yet).
+You need a useapi.net subscription and one or more Kling accounts. Use a paid Kling AI subscription (Standard or higher): the Free plan has no monthly credits, and with credits you buy it makes 720p videos only. Kling 4.0 must be open to the account (a `403` says when it isn't yet).
 
 ### Customize
 
