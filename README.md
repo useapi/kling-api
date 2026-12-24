@@ -160,7 +160,7 @@ Through useapi.net, up to 120 seconds in one request: [long video](https://useap
 
 ### How much does the Kling API cost?
 
-Through useapi.net, a 5-second Kling 3.0 video at 1080p with sound costs $0.65 on Kling's Pro subscription, against $0.84 on Kling's developer API, where you buy a prepaid pack first (as of December 2026). On Pro, a 5-second Kling 4.0 video costs $0.54 at 720p and $0.81 at 1080p, and Kling 4.0 Flash $0.33. Text-to-speech and face detection are free. The [price table](https://useapi.net/docs/api-kling-v1?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api#pricing) covers every model and subscription.
+Through useapi.net, a 5-second Kling 3.0 video at 1080p with sound costs $0.65 on Kling's Pro subscription, against $0.84 on Kling's developer API, where you buy a prepaid pack first (as of December 2026). On Pro, a 5-second Kling 4.0 video costs $0.54 at 720p and $0.81 at 1080p, and Kling 4.0 Flash $0.33. Text-to-speech and face detection are free. The [price table](https://useapi.net/docs/api-kling-v1?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api#pricing) covers every model and subscription. The [price calculator](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=kling-api#calculator) works out the cost of your own request.
 
 ### Do I need a Kling API key?
 
